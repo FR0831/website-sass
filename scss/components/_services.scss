@@ -1,0 +1,32 @@
+.services
+{
+    text-align: center;  
+    &__title
+    {
+        margin-bottom: 2rem;
+    }
+
+    &__card
+    {
+        margin-bottom:1.5rem;
+        height: 18rem;
+        max-height: 25rem;
+        box-shadow: var(--box-light-shadow);
+        border-radius: var(--radius);
+        padding: 1rem 1.5rem;
+        transition: var(--transition);
+    }
+
+     &__card:hover
+     {
+        box-shadow: var(--box-dark-shadow);
+        transform: scale(1.02);
+     }
+    &__icon
+    {
+        font-size: 1.75rem;
+        color: var(--primary-color-light);
+    }
+
+
+}

@@ -1,0 +1,24 @@
+.light-dark
+{
+   position: absolute;
+    right: 1.5rem;
+    top: 2.1rem;
+    color: var(--text-color);
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+
+body.dark-theme
+{
+   --primary-color-light: hsl(var(--hue), var(--sat), 70%);
+   --container-color: #fff;
+    --title-color: hsl(var(--hue), 4%, 0%);
+    --text-color: hsl(var(--hue), 4%, 80%);
+    --body-color: hsl(var(--hue), 2%, 30%);
+
+    .about__img
+    {
+        background: var(--container-color);
+    }
+}

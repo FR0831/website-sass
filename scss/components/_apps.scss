@@ -1,0 +1,45 @@
+.apps
+{
+    text-align: center;
+
+
+    &__buttons
+    {
+        display: flex;
+        flex-direction: row;
+        margin-top: 1rem;
+        // justify-content: space-between;
+    }
+    &__btn
+    {
+        display: flex;
+        flex-direction: row;
+        background: var(--primary-color-light);
+        color: var(--container-color);
+        width: 8rem;
+        max-width: 10rem;
+        margin: 1rem auto;
+        padding: 0.5rem 0.5rem;
+        justify-content: space-evenly;
+        align-content: center;
+        border-radius: var(--radius);
+        margin-bottom: 1rem;
+        cursor: pointer;
+        transition: var(--transition);
+    }
+
+    &__btn:hover
+    {
+    background: var(--container-color);
+    color: var(--primary-color);
+    outline: 1px solid var(--primary-color-light);
+    }
+
+    &__btn:hover .btn__app
+    {
+       color: var(--primary-color);
+    }
+    
+}
+
+

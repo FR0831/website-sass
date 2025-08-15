@@ -1,0 +1,44 @@
+.container
+{
+    width: 90vw;
+    max-width: 1170px;
+    margin: 0 auto;
+    display: grid;
+    gap: 1.5rem;
+}
+
+.section
+{
+    margin:5rem 2.5rem;
+}
+
+.container__info
+{
+        height: 14rem;
+        margin: 1rem 0;
+        max-width: 20rem;
+}
+.container__title
+{
+    color: var(--primary-color);
+}
+
+
+.container__text
+{
+      margin: 1rem 0;
+      max-width: 25rem; 
+}
+.svg
+{
+    &__img
+    {
+        height: 25rem;
+        width: 100%;
+        margin: 0 auto;
+        max-height: 30rem;
+        max-width: 30rem;
+        object-fit: cover;
+        border-radius: var(--radius);
+    }
+}

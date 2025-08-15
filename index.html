@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FR || Sass</title>
+    <!-- css file -->
+    <link rel="stylesheet" href="./css/main.css" />
+    <!-- bootstrap icons -->
+    <link rel="stylesheet" href="./fonts/font/bootstrap-icons.css" />
+    <!-- favicon -->
+    <link
+      rel="shortcut icon"
+      href="./favicon_io/android-chrome-192x192.png"
+      type="image/x-icon"
+    />
+    <link
+      rel="shortcut icon"
+      href="./favicon_io/android-chrome-512x512.png"
+      type="image/x-icon"
+    />
+    <link
+      rel="shortcut icon"
+      href="./favicon_io/apple-touch-icon.png"
+      type="image/x-icon"
+    />
+
+    <link
+      rel="shortcut icon"
+      href="./favicon_io/favicon-16x16.png"
+      type="image/x-icon"
+    />
+
+    <link
+      rel="shortcut icon"
+      href="./favicon_io/favicon-32x32.png"
+      type="image/x-icon"
+    />
+
+    <link
+      rel="shortcut icon"
+      href="./favicon_io/favicon.ico"
+      type="image/x-icon"
+    />
+  </head>
+  <body>
+    <!-- -------------------------------- -->
+    <!--             header                     -->
+    <!-- -------------------------------- -->
+
+    <header class="header" id="header">
+      <nav class="nav container">
+        <a href="#" class="nav__logo">FR</a>
+        <div class="nav__menu" id="nav__menu">
+          <ul class="nav__info">
+            <li class="nav__list">
+              <a href="#home" class="nav__item">صفحه اصلی</a>
+            </li>
+            <li class="nav__list">
+              <a href="#about" class="nav__item">درباره ما</a>
+            </li>
+            <li class="nav__list">
+              <a href="#services" class="nav__item">خدمات</a>
+            </li>
+            <li>
+              <a href="#contact" class="nav__item">ارتباط با ما</a>
+            </li>
+              <i class=" light-dark bi bi-toggle-off" id="theme-button"></i>
+          </ul>
+        </div>
+
+        <div class="nav__toggle" id="nav__toggle">
+          <i class="bi bi-list-nested"></i>
+        </div>
+        <a href="#" class="btn btn__nav">لورم ایپسوم</a>
+      </nav>
+    </header>
+
+    <!-- -------------------------------- -->
+    <!--            end of  header                     -->
+    <!-- -------------------------------- -->
+
+    <!-- -------------------------------- -->
+    <!--             Home                     -->
+    <!-- -------------------------------- -->
+    <section class="section home" id="home">
+      <article class="home__pic">
+        <img
+          class="svg__img home__img"
+          src="./images/4.svg"
+          alt="home-picture"
+        />
+      </article>
+
+      <article class="home__info container__info">
+        <h3>لورم ایپسوم متن ساختگی</h3>
+        <h3 class="home__title container__title">لورم ایپسوم</h3>
+        <p class="home__text container__text">
+          لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده
+          از طراحان گرافیک است
+        </p>
+        <a href="#" class="btn btn__home">لورم ایپسوم</a>
+      </article>
+    </section>
+
+    <!-- -------------------------------- -->
+    <!--             end of Home                     -->
+    <!-- -------------------------------- -->
+    <!-- -------------------------------- -->
+    <!--             about-us                     -->
+    <!-- -------------------------------- -->
+    <section class="section about" id="about">
+      <article class="about__pic">
+        <img
+          src="./images/1.svg"
+          alt="about-picture"
+          class="svg__img about__img"
+        />
+      </article>
+
+      <article class="about__info container__info">
+        <h3>لورم ایپسوم متن ساختگی</h3>
+        <h3 class="about__title container__title">درباره ما</h3>
+        <p class="about__text container__text">
+          لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده
+          از طراحان گرافیک است
+        </p>
+      </article>
+    </section>
+    <!-- -------------------------------- -->
+    <!--             end of about-us                      -->
+    <!-- -------------------------------- -->
+
+    <!-- -------------------------------- -->
+    <!--             support                     -->
+    <!-- -------------------------------- -->
+
+    <section class="section support">
+      <article class="support__pic">
+        <img
+          class="svg__img support__img"
+          src="./images/8.svg"
+          alt="support-picture"
+        />
+      </article>
+
+      <article class="support__info container__info">
+        <h3>لورم ایپسوم متن ساختگی</h3>
+        <h3 class="support__title container__title">پشتیبانی</h3>
+        <p class="support__text container__text">
+          لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده
+          از طراحان گرافیک است
+        </p>
+      </article>
+    </section>
+    <!-- -------------------------------- -->
+    <!--             end of support                      -->
+    <!-- -------------------------------- -->
+
+    <!-- -------------------------------- -->
+    <!--             services                     -->
+    <!-- -------------------------------- -->
+    <section class="section services" id="services">
+      <article class="services__title">
+        <h3>لورم ایپسوم متن ساختگی</h3>
+      </article>
+
+      <div class="services__cards">
+        <article class="services__card">
+          <h3>لورم ایپسوم</h3>
+          <div class="services__icon">
+            <i class="bi bi-browser-edge"></i>
+          </div>
+          <p class="services__text container__text">
+            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
+            استفاده از طراحان گرافیک است
+          </p>
+          <a href="#" class="btn btn__services">مشاهده بیشتر</a>
+        </article>
+
+        <article class="services__card">
+          <h3>لورم ایپسوم</h3>
+          <div class="services__icon">
+            <i class="bi bi-browser-firefox"></i>
+          </div>
+          <p class="services__text container__text">
+            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
+            استفاده از طراحان گرافیک است
+          </p>
+          <a href="#" class="btn btn__services">مشاهده بیشتر</a>
+        </article>
+
+        <article class="services__card">
+          <h3>لورم ایپسوم</h3>
+          <div class="services__icon">
+            <i class="bi bi-browser-chrome"></i>
+          </div>
+          <p class="services__text container__text">
+            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با
+            استفاده از طراحان گرافیک است
+          </p>
+          <a href="#" class="btn btn__services">مشاهده بیشتر</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- -------------------------------- -->
+    <!--             end of services                      -->
+    <!-- -------------------------------- -->
+
+    <!-- -------------------------------- -->
+    <!--             Apps                      -->
+    <!-- -------------------------------- -->
+    <section class="section apps">
+      <article class="apps__pic">
+        <img
+          src="./images/3.svg"
+          alt="apps-picture"
+          class="svg__img apps__img"
+        />
+      </article>
+
+      <article class="apps__info container__info">
+        <h3>لورم ایپسوم متن ساختگی</h3>
+        <h3 class="apps__title container__title">برنامه ها</h3>
+        <p class="apps__text container__text">
+          لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده
+          از طراحان گرافیک است چاپگرها و متون بلکه روزنامه و مجله در ستون و
+          سطرآنچنان که لازم است.
+        </p>
+        <article class="apps__buttons">
+          <div class="apps__btn">
+            <a href="#" class="btn__app">App Store</a>
+            <i class="bi bi-apple"></i>
+          </div>
+
+          <div class="apps__btn">
+            <a href="#" class="btn__app">Google Play</a>
+            <i class="bi bi-google-play"></i>
+          </div>
+        </article>
+      </article>
+    </section>
+
+    <!-- -------------------------------- -->
+    <!--             end of Apps                      -->
+    <!-- -------------------------------- -->
+
+    <!-- -------------------------------- -->
+    <!--             contact-us                    -->
+    <!-- -------------------------------- -->
+    <section class="section contact" id="contact">
+      <h3>تماس با ما</h3>
+      <div class="contact__info">
+        <p class="container__text contact__text">
+          لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده
+          از طراحان گرافیک است چاپگرها و متون بلکه روزنامه و مجله در ستون و
+          سطرآنچنان که لازم است.
+        </p>
+      
+      <div class="contact__num">
+        <p><span>شماره تماس: </span>000-000-0910</p>
+        <p><span>ایمیل: </span>fr0108877@gmail.com</p>
+        <p><span>آدرس: </span>لورم ایپسوم متن ساختگی</p>
+      </div>
+        <div class="contact__button">
+        <a href="#" class="btn contact__btn">تماس با ما</a>
+      </div>
+      </div>
+
+    
+    </section>
+    <!-- -------------------------------- -->
+    <!--             contact-us                      -->
+    <!-- -------------------------------- -->
+
+
+
+     <!-- -------------------------------- -->
+    <!--             footer                      -->
+    <!-- -------------------------------- -->
+        <footer class="footer">
+          <div class="footer__container">
+          <article class="footer__title">
+            <h4 class="footer__banner">FR</h4>
+            <ul class="footer__list">
+              <li class="footer__item">
+                لورم ایپسوم متن ساختگی
+              </li>
+            </ul>
+          </article>
+
+
+          <article class="footer__title">
+            <h4 class="footer__banner">خدمات ما</h4>
+            <ul class="footer__list">
+              <li class="footer__item">تخفیف ها</li>
+              <li class="footer__item">قیمت ها</li>
+              <li class="footer__item">گزارش بگ</li>
+              <li class="footer__item">قوانین و مقررات</li>
+            </ul>
+          </article>
+
+
+          <article class="footer__title">
+            <h4 class="footer__banner">شرکت ما</h4>
+            <ul class="footer__list">
+              <li class="footer__item">مقالات</li>
+              <li class="footer__item">قراردادها</li>
+              <li class="footer__item">لورم ایپسوم</li>
+            </ul>
+          </article>
+
+          <article class="footer__title">
+            <h4 class="footer__banner">لورم ایپسوم</h4>
+            <ul class="footer__list">
+              <li class="footer__item">پشتیبانی</li>
+              <li class="footer__item">پرسش و پاسخ</li>
+              <li class="footer__item">حمایت از ما</li>
+            </ul>
+          </article>
+
+          <article class="footer__icons">
+            <i class="bi bi-twitter"></i>
+            <i class="bi bi-telegram"></i>
+            <i class="bi bi-instagram"></i>
+            
+          </article>
+           </div>
+          <p class="footer__copy">&copy;کلیه حقوق نزد FR محفوظ است.</p>
+        </footer>   
+     <!-- -------------------------------- -->
+    <!--             end of footer                      -->
+    <!-- -------------------------------- -->
+
+
+
+     <!-- -------------------------------- -->
+    <!--             scroll-up                     -->
+    <!-- -------------------------------- -->
+    <a class="scrollup" href="#" id="scroll-up"> 
+      <i class="scrollup__icon bi bi-arrow-up"></i>
+    </a>
+
+
+
+
+     <!-- -------------------------------- -->
+    <!--             end of scroll-up                      -->
+    <!-- -------------------------------- -->
+
+    <!-- ------------javascript ------------>
+    <script src="./js/app.js"></script>
+  </body>
+</html>

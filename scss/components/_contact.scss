@@ -1,0 +1,17 @@
+.contact {
+     padding:5rem 0 3rem 0;
+    .container__text
+    {
+        max-width: 30rem;
+    }
+  h3 {
+    text-align: center;
+  }
+
+  &__num {
+    margin: 0 auto;
+  }
+  &__num span {
+    font-weight: bold;
+  }
+}

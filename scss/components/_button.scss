@@ -1,0 +1,37 @@
+.btn {
+  display: inline-block;
+  background: var(--primary-color);
+  color: var(--container-color);
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius);
+  transition: var(--transition);
+  &:hover {
+    background: var(--container-color);
+    outline: 1px solid var(--primary-color-light);
+    color: var(--primary-color);
+  }
+  &__nav {
+    text-align: center;
+    display: none;
+  }
+
+  &__home {
+    padding: 0.25rem 1rem;
+  }
+
+  &__services {
+    background: var(--container-color);
+    color: var(--primary-color);
+    outline: 1px solid var(--primary-color-light);
+    padding: 0.5rem 1rem;
+  }
+  &__services:hover {
+    background: var(--primary-color);
+    color: var(--container-color);
+  }
+
+  &__app {
+    color: var(--container-color);
+  }
+
+}

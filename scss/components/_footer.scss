@@ -1,0 +1,43 @@
+.footer
+{
+    background: var( --primary-color-lighten);
+    padding: 3rem 1rem 2rem 1rem;
+    &__banner
+    {
+        font-size: 1.2rem;
+        font-weight: bold;
+    }
+
+    &__list
+    {
+        color: var(--text-color);
+        margin-bottom: 1.5rem;
+    }
+    &__item
+    {
+        cursor: pointer;
+    }
+
+    &__icons
+    {
+        display: flex;
+        flex-direction: row;
+        margin: 0 auto;
+        gap: 3rem;
+        cursor: pointer;
+        transition: var(--trasition);
+    }
+
+    &__icons i:hover 
+    {
+        color: var(--primary-color);
+        transform: scale(1.02);
+    }
+
+    &__copy
+   
+    {
+        margin: 0 auto;
+        text-align: center;
+    }
+}
